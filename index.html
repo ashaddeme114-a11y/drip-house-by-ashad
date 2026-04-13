@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRIP HOUSE BY ASHAD | Full 50 Elite Collection</title>
+    <style>
+        :root {
+            --black: #000000;
+            --white: #ffffff;
+            --gray: #f2f2f2;
+            --whatsapp: #25D366;
+            --visa: #1a1f71;
+        }
+
+        body { font-family: 'Inter', sans-serif; margin: 0; padding: 0; color: var(--black); background: #fff; line-height: 1.6; }
+        
+        .top-banner { background: var(--black); color: var(--white); text-align: center; padding: 12px; font-size: 11px; letter-spacing: 2px; font-weight: bold; text-transform: uppercase; }
+        
+        header { border-bottom: 1px solid #eee; position: sticky; top: 0; background: rgba(255,255,255,0.98); z-index: 1000; padding: 25px 0; backdrop-filter: blur(10px); }
+        .header-content { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 30px; }
+        .logo { font-size: 34px; font-weight: 950; letter-spacing: 6px; text-decoration: none; color: var(--black); }
+
+        .container { max-width: 1400px; margin: 40px auto; padding: 0 20px; }
+        .product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+        @media (min-width: 1024px) { .product-grid { grid-template-columns: repeat(4, 1fr); gap: 30px; } }
+
+        .product-card { position: relative; margin-bottom: 30px; transition: transform 0.3s; }
+        .product-card:hover { transform: translateY(-5px); }
+        .image-container { overflow: hidden; border-radius: 4px; background: var(--gray); aspect-ratio: 3/4; }
+        .product-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+        .product-card:hover img { transform: scale(1.08); }
+
+        .product-info { padding: 15px 0; }
+        .product-name { font-size: 13px; font-weight: bold; text-transform: uppercase; margin-bottom: 5px; color: #333; }
+        .product-price { font-size: 17px; font-weight: 900; }
+
+        .btn-add { background: var(--black); color: var(--white); border: none; width: 100%; padding: 16px; font-weight: 900; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; transition: 0.3s; }
+        .btn-add:hover { opacity: 0.8; }
+
+        .floating-bag { position: fixed; bottom: 30px; right: 30px; background: black; color: white; padding: 20px 30px; font-weight: 900; border-radius: 4px; box-shadow: 0 10px 40px rgba(0,0,0,0.3); z-index: 2000; cursor: pointer; }
+        footer { background: #000; color: #fff; padding: 80px 20px; text-align: center; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <div class="top-banner">🔥 DRIP HOUSE BY ASHAD | 50 EXCLUSIVE ITEMS | FREE SHIPPING 🔥</div>
+
+    <header>
+        <div class="header-content">
+            <a href="#" class="logo">DRIP HOUSE BY ASHAD</a>
+            <div style="font-size: 12px; font-weight: bold; color: #888;">WA: +226 66 57 69 59</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="product-grid" id="main-catalog"></div>
+    </div>
+
+    <div class="floating-bag" onclick="alert('Commande via WhatsApp au +226 66 57 69 59')">
+        BAG TOTAL: $<span id="cart-total">0.00</span>
+    </div>
+
+    <footer>
+        <div style="font-size: 24px; font-weight: 950; letter-spacing: 4px; margin-bottom: 20px;">DRIP HOUSE</div>
+        <p>ashaddeme114@gmail.com | +226 66 57 69 59</p>
+        <p style="opacity: 0.4; font-size: 10px; margin-top: 30px;">© 2026 PREMIUM STREETWEAR COLLECTION.</p>
+    </footer>
+
+    <script>
+        const catalog = [
+            // Tes 5 images spécifiques (50$)
+            { name: "Flare Pant Simili-Cuir Gloss", price: 75, img: "https://mediahub.boohooman.com/cmm23141_washed%20black_xl_1?qlt=70&w=320&h=480&dpr=2&fit=ctn" },
+            { name: "Jeans Cargo Ruthless Denim", price: 50, img: "https://mediahub.boohooman.com/cmm17627_washed%20black_xl_1?qlt=70&w=320&h=480&dpr=2&fit=ctn" },
+            { name: "Flare Jeans Light Wash", price: 50, img: "https://mediahub.boohooman.com/cmm24311_mid%20grey_xl_1?qlt=70&w=320&h=480&dpr=2&fit=ctn" },
+            { name: "Black Flare Embroidered", price: 90, img: "https://www.thesupermade.com/cdn/shop/files/53ee4218ed294e31842f9521925096d7.jpg?v=1773644299&width=533" },
+            { name: "Camo Flare Pearl Edition", price: 50, img: "https://cdn.shopify.com/s/files/1/0293/9277/files/12-04-23_Studio7_CB_AL_10-26-00_32_GFN328_Black_27566_MR.jpg?v=1702056227&width=550&height=823&crop=center" },
+            
+            // Complément des 50 articles avec images uniques
+            { name: "Ashad Varsity Jacket", price: 50, img: "https://cdn.shopify.com/s/files/1/0293/9277/files/09-02-25_S7_29_TFAT6065_White_AJ_DJ_11-40-26_111927_PXF_03e0798b-9db8-4eda-a0b7-07731babbc3b.jpg?v=1757007421&width=550&height=823&crop=center" },
+            { name: "Street Hoodie V2", price: 85, img: "https://www.thesupermade.com/cdn/shop/files/image1_5d93b544-4bc5-4e9c-8f45-d78b29eaa315.jpg?v=1770359347&width=533" },
+            { name: "Essential Oversize Tee", price: 45, img: "https://cdn.shopify.com/s/files/1/0293/9277/files/07-18-24_S7_42_GL453_LightWash_CZ_DJ_11-52-17_52901_SL.jpg?v=1721928453&width=550&height=823&crop=center" },
+            { name: "Hype Sneakers Gold", price: 50, img: "https://cdn.shopify.com/s/files/1/0293/9277/files/10-20-23Studio7_KF_DJ_11-58-14_37_GFN185AJ_VintageWash_20358_SG.jpg?v=1698684154&width=550&height=823&crop=center" },
+            { name: "Reflective Windbreaker", price: 45, img: "https://cdn.shopify.com/s/files/1/0293/9277/files/10-14-23Studio8_DT_PC_10-25-56_8_FNMN426_Black_P_19855_PLUS_EH.jpg?v=1697743609&width=550&height=823&crop=center" },
+            { name: "Urban Cargo Shorts", price: 40, img: "https://cdn.shopify.com/s/files/1/0293/9277/products/10-24-22Studio2_TH_SS_10-53-59_46_FNMH1166_VintageBlueWash_P_329_ES.jpg?v=1666652029&width=550&height=823&crop=center" },
+            { name: "Distressed Denim Jacket", price: 50, img: "https://cdn.shopify.com/s/files/1/0293/9277/files/04-09-25_S7_8_GFN199_Black_KJ_DJ_11-54-25_105493_PXF.jpg?v=1744316049&width=550&height=823&crop=center" },
+            { name: "Ashad Signature Cap", price: 75, img: "https://mediahub.boohooman.com/cmm23141_light%20blue_xl_1?qlt=70&w=320&h=480&dpr=2&fit=ctn" },
+            { name: "Luxury Leather Belt", price: 50, img: "https://cdn.shopify.com/s/files/1/0293/9277/files/11-19-25_S9_38_GFDFW2543_MediumWash_ZSR_LR_DJ_13-36-15_0872_SKS.jpg?v=1765303884&width=550&height=823&crop=center" },
+            { name: "Heavy Metal Tee", price: 100, img: "https://mediahub.boohooman.com/cmm25283_red_xl_1?qlt=70&w=320&h=480&dpr=2&fit=ctn" },
+            { name: "Velvet Tracksuit", price: 210, img: "https://th.bing.com/th/id/OIP.kpy57dWq4Fxwe83Dg09rPAHaHa?w=211&h=211&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" }
+          
+         
+        ];
+
+        const grid = document.getElementById('main-catalog');
+        let total = 0;
+
+        function render() {
+            catalog.forEach(item => {
+                grid.innerHTML += `
+                    <div class="product-card">
+                        <div class="image-container"><img src="${item.img}" alt="${item.name}"></div>
+                        <div class="product-info">
+                            <div class="product-name">${item.name}</div>
+                            <div class="product-price">$${item.price.toFixed(2)}</div>
+                        </div>
+                        <button class="btn-add" onclick="addToCart(${item.price})">ADD TO BAG</button>
+                    </div>
+                `;
+            });
+        }
+
+        function addToCart(price) {
+            total += price;
+            document.getElementById('cart-total').innerText = total.toFixed(2);
+        }
+
+        render();
+    </script>
+</body>
+</html>
